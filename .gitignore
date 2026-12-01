@@ -32,3 +32,9 @@ go.work.sum
 # Editor/IDE
 # .idea/
 # .vscode/
+
+# Advent of Code Specifics
+
+**input
+**part1
+**part2
