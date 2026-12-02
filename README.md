@@ -14,3 +14,7 @@ Going to approach this year's advent of code as an "AI Cleanse" (what my office 
     - https://go.dev/blog/maps
     - https://gobyexample.com/ 
     - https://www.honeybadger.io/blog/comprehensive-guide-to-file-operations-in-go/
+
+- Day 2
+    - https://www.tutorialspoint.com/article/golang-program-to-sort-a-string
+    - https://go.dev/blog/strings
