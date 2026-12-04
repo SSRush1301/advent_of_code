@@ -18,3 +18,6 @@ Going to approach this year's advent of code as an "AI Cleanse" (what my office 
 - Day 2
     - https://www.tutorialspoint.com/article/golang-program-to-sort-a-string
     - https://go.dev/blog/strings
+
+- Day 3
+    - https://www.reddit.com/r/golang/comments/xmjwqf/matrix_in_golang/
