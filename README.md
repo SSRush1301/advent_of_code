@@ -21,3 +21,6 @@ Going to approach this year's advent of code as an "AI Cleanse" (what my office 
 
 - Day 3
     - https://www.reddit.com/r/golang/comments/xmjwqf/matrix_in_golang/
+
+- Day 4
+    - https://medium.com/@rubenosmaralvarado/unlocking-uniqueness-mastering-the-unique-character-algorithm-in-go-beaa6ff3b09a
